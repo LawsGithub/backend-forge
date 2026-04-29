@@ -1,0 +1,17 @@
+[project]
+name = "backend-forge"
+version = "0.1.0"
+description = "AI-assisted backend scaffolding and security review CLI for layered architecture"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1",
+    "jinja2>=3.1",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+]
+[project.scripts]
+backend-forge = "backend_forge.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
